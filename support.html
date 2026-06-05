@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — Tanga</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      color: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 28px; font-weight: 800; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+    h2 { font-size: 22px; margin: 32px 0 12px; color: #0f172a; }
+    p { color: #334155; }
+    a { color: #6366f1; font-weight: 600; }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px;
+      margin: 16px 0;
+    }
+    details {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 8px 0;
+    }
+    summary { font-weight: 700; cursor: pointer; }
+    .back { display: block; text-align: center; margin-top: 40px; color: #64748b; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Support — Tanga</h1>
+  </header>
+  <main>
+    <h2>Bog'lanish</h2>
+    <div class="card">
+      <p>Savol, taklif yoki muammo bo'lsa, biz bilan bog'laning:</p>
+      <p>📧 Email: <a href="mailto:abdulaziz0200@icloud.com">abdulaziz0200@icloud.com</a><br>
+      💬 Telegram: <a href="https://t.me/abdulaziz002">@abdulaziz002</a></p>
+    </div>
+
+    <h2>Tez-tez so'raladigan savollar (FAQ)</h2>
+
+    <details>
+      <summary>Ma'lumotlarim qayerda saqlanadi?</summary>
+      <p>Hammasi sizning telefoningizning ichida, ilovaning xususiy xotirasida (SQLite bazasi). Hech qanaqa serverga yuborilmaydi.</p>
+    </details>
+
+    <details>
+      <summary>Telefonim sinsa, ma'lumotlarim yo'qoladimi?</summary>
+      <p>Ha. Shuning uchun vaqti-vaqti bilan Sozlamalar → JSON eksport orqali backup oling va o'zingizga Telegram'ga yuboring.</p>
+    </details>
+
+    <details>
+      <summary>Yangi telefonga qanday o'tkazaman?</summary>
+      <p>1. Eski telefonda: Sozlamalar → JSON eksport → faylni saqlang<br>2. Yangi telefonda: ilovani o'rnating → Sozlamalar → Backup fayldan tiklash → faylni tanlang</p>
+    </details>
+
+    <details>
+      <summary>Kategoriya qo'shish mumkinmi?</summary>
+      <p>Hozircha standart kategoriyalar qattiq qo'yilgan. Kelajakdagi versiyalarda foydalanuvchi kategoriyalarini qo'shamiz.</p>
+    </details>
+
+    <details>
+      <summary>Ilova ofllayn ishlaydimi?</summary>
+      <p>Ha, ilovaga internet umuman kerak emas. Hammasi telefonda.</p>
+    </details>
+
+    <details>
+      <summary>Reklamalar bormi?</summary>
+      <p>Yo'q. Ilova butunlay bepul, reklamasiz, kuzatuvsiz.</p>
+    </details>
+
+    <a class="back" href="./">← Back to home</a>
+  </main>
+</body>
+</html>
